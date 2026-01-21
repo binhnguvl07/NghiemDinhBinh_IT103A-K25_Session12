@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #111827;
+}
+
+.faq {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #6366f1;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.faq h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.faq p {
+  margin: 14px 0 40px;
+  color: #6b7280;
+  font-size: 18px;
+}
+
+.accordion {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f9fafb;
+}
+
+.item {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.question {
+  width: 100%;
+  padding: 18px 20px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.item.active .question {
+  background: #6366f1;
+  color: white;
+}
+
+.icon {
+  transition: transform 0.3s;
+}
+
+.item.active .icon {
+  transform: rotate(180deg);
+}
+
+.answer {
+  display: none;
+  padding: 18px 20px;
+  background: white;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.item.active .answer {
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<section class="faq">
+  <div style="text-align:center">
+    <div class="badge">Câu hỏi thường gặp</div>
+    <h1>Bạn có thắc mắc?</h1>
+    <p>Chúng tôi sẵn sàng giải đáp mọi thắc mắc của bạn</p>
+  </div>
+
+  <div class="accordion">
+
+    <div class="item active">
+      <button class="question">
+        Tôi có thể học trên điện thoại không?
+        <span class="icon">⌃</span>
+      </button>
+      <div class="answer">
+        Có, nền tảng của chúng tôi hoàn toàn tương thích với mọi thiết bị bao gồm điện thoại, tablet và máy tính. Bạn có thể học mọi lúc, mọi nơi.
+      </div>
+    </div>
+
+    <div class="item">
+      <button class="question">
+        Chứng chỉ có được công nhận không?
+        <span class="icon">⌃</span>
+      </button>
+      <div class="answer"></div>
+    </div>
+
+    <div class="item">
+      <button class="question">
+        Tôi có thể hoàn tiền nếu không hài lòng?
+        <span class="icon">⌃</span>
+      </button>
+      <div class="answer"></div>
+    </div>
+
+    <div class="item">
+      <button class="question">
+        Làm thế nào để liên hệ với giảng viên?
+        <span class="icon">⌃</span>
+      </button>
+      <div class="answer"></div>
+    </div>
+
+    <div class="item">
+      <button class="question">
+        Tôi có thể tải video về để xem offline không?
+        <span class="icon">⌃</span>
+      </button>
+      <div class="answer"></div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+const items = document.querySelectorAll(".item");
+
+items.forEach(item => {
+  item.querySelector(".question").onclick = () => {
+    items.forEach(i => i.classList.remove("active"));
+    item.classList.add("active");
+  };
+});
+</script>
+
+</body>
+</html>

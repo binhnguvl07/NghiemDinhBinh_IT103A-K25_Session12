@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Card</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #f2f2f2;
+      padding: 20px;
+    }
+
+    .course-card {
+      width: 360px;
+      margin: auto;
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+    .course-header {
+      height: 160px;
+      background: linear-gradient(135deg, #6f7cf4, #7a5ad9);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .course-header i {
+      font-size: 48px;
+      color: white;
+    }
+
+    .badge {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      color: white;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .course-body {
+      padding: 16px;
+    }
+
+    .course-tag {
+      display: inline-block;
+      background: #eef2ff;
+      color: #5b6cff;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .course-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #111;
+    }
+
+    .rating {
+      color: #facc15;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .course-desc {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .course-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: #666;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .course-info span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .course-footer {
+      margin-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: 700;
+      color: #4f46e5;
+    }
+
+    .btn {
+      background: #2563eb;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="course-card">
+
+    <div class="course-header">
+      <div class="badge">Bán chạy</div>
+      <i class="fa-solid fa-code"></i>
+    </div>
+
+    <div class="course-body">
+      <div class="course-tag">Lập trình</div>
+
+      <div class="title-row">
+        <div class="course-title">Lập trình Web Full Stack</div>
+        <div class="rating">⭐ 4.9</div>
+      </div>
+
+      <div class="course-desc">
+        Học lập trình web từ cơ bản đến nâng cao với các công nghệ hiện đại nhất
+      </div>
+
+      <div class="course-info">
+        <span><i class="fa-regular fa-clock"></i> 40 giờ</span>
+        <span><i class="fa-solid fa-users"></i> 12K+ học viên</span>
+      </div>
+
+      <div class="course-footer">
+        <div class="price">2.990.000đ</div>
+        <a href="#" class="btn">Xem chi tiết</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

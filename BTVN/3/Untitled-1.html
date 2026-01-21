@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bảng giá</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f7f8fc;
+  color: #111;
+}
+
+.pricing {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background: #eef2ff;
+  color: #5b6cff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.pricing h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.pricing p {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.plan {
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px 24px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.plan.highlight {
+  border: 2px solid #4f46e5;
+  transform: translateY(-8px);
+}
+
+.plan h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 34px;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.price span {
+  font-size: 14px;
+  color: #777;
+  font-weight: 400;
+}
+
+.divider {
+  height: 1px;
+  background: #eee;
+  margin: 20px 0;
+}
+
+.features {
+  list-style: none;
+  flex: 1;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.features .yes {
+  color: #16a34a;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #4f46e5;
+  color: #4f46e5;
+}
+
+.btn.primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.highlight {
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="pricing">
+  <div class="badge">Bảng giá</div>
+  <h1>Chọn gói phù hợp với bạn</h1>
+  <p>Linh hoạt và phù hợp với mọi nhu cầu học tập</p>
+
+  <div class="pricing-grid">
+
+
+    <div class="plan">
+      <h3>Cơ bản</h3>
+      <div class="price">499.000đ <span>/tháng</span></div>
+
+      <div class="divider"></div>
+
+      <ul class="features">
+        <li><i class="fa-solid fa-check yes"></i> Truy cập 50+ khóa học</li>
+        <li><i class="fa-solid fa-check yes"></i> Học trên mọi thiết bị</li>
+        <li><i class="fa-solid fa-check yes"></i> Hỗ trợ cộng đồng</li>
+        <li><i class="fa-solid fa-check yes"></i> Chứng chỉ</li>
+        <li><i class="fa-solid fa-check yes"></i> Hỗ trợ 1-1</li>
+      </ul>
+
+      <a href="#" class="btn">Chọn gói</a>
+    </div>
+
+    <div class="plan highlight">
+      <h3>Chuyên nghiệp</h3>
+      <div class="price">999.000đ <span>/tháng</span></div>
+
+      <div class="divider"></div>
+
+      <ul class="features">
+        <li><i class="fa-solid fa-check yes"></i> Truy cập tất cả khóa học</li>
+        <li><i class="fa-solid fa-check yes"></i> Học trên mọi thiết bị</li>
+        <li><i class="fa-solid fa-check yes"></i> Hỗ trợ cộng đồng</li>
+        <li><i class="fa-solid fa-check yes"></i> Chứng chỉ sau mỗi khóa học</li>
+        <li><i class="fa-solid fa-check yes"></i> Hỗ trợ 1-1 với mentor</li>
+      </ul>
+
+      <a href="#" class="btn primary">Chọn gói</a>
+    </div>
+
+    <div class="plan">
+      <h3>Doanh nghiệp</h3>
+      <div class="price">Liên hệ</div>
+
+      <div class="divider"></div>
+
+      <ul class="features">
+        <li><i class="fa-solid fa-check yes"></i> Tất cả tính năng Pro</li>
+        <li><i class="fa-solid fa-check yes"></i> Quản lý nhóm học viên</li>
+        <li><i class="fa-solid fa-check yes"></i> Báo cáo tiến độ chi tiết</li>
+        <li><i class="fa-solid fa-check yes"></i> Khóa học tùy chỉnh</li>
+        <li><i class="fa-solid fa-check yes"></i> Hỗ trợ chuyên dụng</li>
+      </ul>
+
+      <a href="#" class="btn">Liên hệ</a>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

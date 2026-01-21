@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Footer EduLearn</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0b1220;
+}
+
+.footer {
+  background: linear-gradient(180deg, #0b1220, #070d18);
+  color: #cbd5e1;
+  padding: 60px 80px 30px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr;
+  gap: 40px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #7c83ff;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.footer-desc {
+  margin: 15px 0 20px;
+  max-width: 300px;
+  line-height: 1.6;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.socials a {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #111827;
+  color: #cbd5e1;
+  margin-right: 8px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: #6366f1;
+  color: white;
+}
+
+.footer h4 {
+  color: white;
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+.contact li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.footer-divider {
+  height: 1px;
+  background: #1f2937;
+  margin: 40px 0 20px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.footer-bottom span {
+  color: #ef4444;
+}
+
+@media (max-width: 900px) {
+  .footer {
+    padding: 40px 20px;
+  }
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+<footer class="footer">
+  <div class="footer-top">
+
+
+    <div>
+      <div class="footer-logo">
+        <i class="fa-solid fa-book"></i>
+        EduLearn
+      </div>
+      <p class="footer-desc">
+        Nền tảng học trực tuyến hàng đầu, mang đến trải nghiệm học tập tốt nhất cho mọi người.
+      </p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Khóa học</h4>
+      <ul>
+        <li><a href="#">Lập trình</a></li>
+        <li><a href="#">Thiết kế</a></li>
+        <li><a href="#">Marketing</a></li>
+        <li><a href="#">Kinh doanh</a></li>
+        <li><a href="#">Ngoại ngữ</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Về chúng tôi</h4>
+      <ul>
+        <li><a href="#">Giới thiệu</a></li>
+        <li><a href="#">Đội ngũ</a></li>
+        <li><a href="#">Sự nghiệp</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Liên hệ</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Hỗ trợ</h4>
+      <ul>
+        <li><a href="#">Trung tâm trợ giúp</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Chính sách</a></li>
+        <li><a href="#">Điều khoản</a></li>
+        <li><a href="#">Bảo mật</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Liên hệ</h4>
+      <ul class="contact">
+        <li><i class="fa-solid fa-envelope"></i> info@edulearn.vn</li>
+        <li><i class="fa-solid fa-phone"></i> 1900 1234</li>
+        <li><i class="fa-solid fa-location-dot"></i> Hà Nội, Việt Nam</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-divider"></div>
+
+  <div class="footer-bottom">
+    <div>© 2025 EduLearn. Tất cả quyền được bảo lưu.</div>
+    <div>Được thiết kế với <span>❤</span> bởi EduLearn Team</div>
+  </div>
+</footer>
+
+</body>
+</html>
